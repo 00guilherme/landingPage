@@ -1,0 +1,99 @@
+* {
+   box-sizing: border-box; /* faz width e height incluirem padding e border no cálculo
+   total do tamanho do elemento*/
+   margin: 0; /*remove margem padrão que o navegador aplica nos elementos*/
+   padding:0; /*Remove o espaçamento interno padrão que o navegador aplica nos elementos*/
+
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif; /* define a fonte principal do texto*/
+    line-height: 1.6; /*aumenta a altura entre as linhas*/
+    color: #8f0101; /*define cor padrão do texto*/
+    background-color: #3c0101; /*define cor do fundo da pagina*/
+    background-image: url('https:https://www.bing.com/images/search?view=detailV2&ccid=BdXY%2ffdZ&id=FB3C5591110344C3545EAD0F1349394DC35D6109&thid=OIP.BdXY_fdZ0RAp9-fy0S0fiAHaEK&mediaurl=https%3a%2f%2fth.bing.com%2fth%2fid%2fR.05d5d8fdf759d11029f7e7f2d12d1f88%3frik%3dCWFdw005SRMPrQ%26riu%3dhttp%253a%252f%252fgetwallpapers.com%252fwallpaper%252ffull%252fc%252f0%252fa%252f883123-full-size-flamengo-wallpapers-1920x1080-retina.jpg%26ehk%3dTAvpfzPC9foOIqjWaVt2mj0F%252bg3Ht1yMD3dY9spQLdY%253d%26risl%3d%26pid%3dImgRaw%26r%3d0&exph=1080&expw=1920&q=imagem+alta+resolu%c3%a7%c3%a3o+flamengo&FORM=IRPRST&ck=09FEE64708B204E3FB33ABF30FF49952&selectedIndex=0&itb=0');
+    
+}
+.container {
+    width: min(1100px, 90%);
+    /* Define a largura como no máximo 1100px ou 90% da tela escolhendo o menor valor*/
+    margin: 0 auto; /* Remove margem em cima/baixo e centraliza horizontalmente o bloco*/
+}
+header {
+   background: #a51b1b; /*define a cor de fundo do cabeçalho*/
+   color: rgb(255, 255, 255); /* Define a cor do texto dentro do cabeçalho*/
+   padding: 20px 0; /* adiciona espaço interno em cima e embaixo, sem espaços nas laterais*/
+}
+nav {
+   display: flex; /* coloca os elementos do menu em layout flexivel*/
+   justify-content: space-between; /* distribui os itens com espaço entre eles */
+   align-items: center; /* alinha os itens verticalmente ao centro */
+   gap: 16px; /* cria um espaçamento entre os itens filhos */
+   flex-wrap: wrap; /*permitem que os itens quebrem para a linha de baixo em telas menores */
+
+}
+nav ul {
+    list-style: none; /* remove as bolinhas padrão da lista */
+    display: flex;
+    gap: 16px; 
+}
+nav a {
+   color:white;
+   text-decoration: none; /* remove o siblinhado padrão dos links */
+   font-weight: bold; /* deixa o texto do link em negrito */
+} 
+ .hero {
+   padding: 60px;
+   text-align: center;
+ }
+  .hero h1 {
+  font-size: 2.5rem; /* Define um tamanho grande para o titulo principal */
+  margin-bottom: 16px; /* adiciona espaço abaixo do titulo */
+}
+.hero p {
+     max-width: 700px; /* Limita a largura máxima do parágrafo para facilitar a leitura */
+     margin: 0 auto 24px; /*remove margin em cima, centraliza horizontalmente e adiciona 
+     margem embaixo */
+}
+.btn {
+   display: inline-block; /* faz o link se comportar como bloco em linha, permitindo
+   padding e tamanho melhor controlados */
+   background: #cb0606;
+   color:white;
+   text-decoration: none;
+   padding: 12px 24px;
+   border-radius: 8px; /* arredonda os cantos do botão */
+   font-weight: bold;
+}
+.grid {
+    display: grid; /* Ativa layout em grade para os elementos filhos */
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* Cria colunas responsivas
+    que se ajustam automaticamente com minimo de 220px */
+    gap: 20px;
+}
+article {
+   background: #f3f4f6;
+   padding: 20px;
+   border-radius: 10px;
+}
+.google-link {
+    padding: 50px;
+    text-align: center;
+}
+.google-link img {
+     max-width: 220px;
+     width: 100%;
+     height: auto;
+     transition: transform 0.3s ease; /* cria uma animação suave para mudanças na 
+     propriedade transform*/
+}
+.google-link img:hover {
+     transform:scale(1.05) ; /* Aumenta levemente a imagem quando o mouse passa sobre ela */
+}
+footer {
+    background: #ffffff;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px; /* cria um espaço acima do rodapé */
+}
